@@ -20,6 +20,7 @@ Includes product listing, add/remove items, quantity updates, subtotal/total cal
 ## Getting Started
 ```bash
 # Install dependencies
+
 npm install
 
 # Run in development
